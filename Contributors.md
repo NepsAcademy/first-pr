@@ -80,3 +80,4 @@
 - [Rayssa Gabriela Morais](https://github.com/rayssa-gm)
 - [Brenno Ribeiro Vieira Schnoor](https://github.com/brenno-schnoor)
 - [Ana Beatriz de Sousa Bezerra](https://github.com/beatrizsbezerra1)
+- [Marcos Glenderson Da Silva Cardoso](https://github.com/Gl3nd3r-o1)
